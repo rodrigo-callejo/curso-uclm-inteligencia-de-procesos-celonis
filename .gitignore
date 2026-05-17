@@ -1,0 +1,29 @@
+# Grabaciones de vídeo
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Subtítulos (asociados a las grabaciones)
+*.vtt
+
+# Archivos comprimidos grandes
+*.zip
+*.rar
+*.7z
+
+# Carpeta de paquetes Python que se coló en el directorio
+UsersrodriAppDataLocalProgramsPythonPython39Libsite-packages/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code interno
+.claude/
